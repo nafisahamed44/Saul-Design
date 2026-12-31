@@ -13,7 +13,7 @@ a{
 }
 
 .container{
-    width: 1320px ;
+    width: 1200px ;
     margin: 0 auto;
 }
 
@@ -58,6 +58,28 @@ a{
     padding-bottom: 73px;
 }
 
+.bannerContent{
+    display: flex;
+    gap: 48px;
+    
+}
+
+.bannerLeft{
+    margin-top: 39px;
+    margin-left: 90px;
+    position: relative;
+
+}
+
+.bannerLeft img {
+    position: absolute;
+    top: 62px;
+    left: -90px;
+}
+
+
+
+
 .bannerLeft h1{ 
     font-family: "Poppins", sans-serif;
     font-weight: 700;
@@ -70,3 +92,372 @@ a{
 .bannerLeft h1 span {
     color:#00ADB5;
 }
+
+.bannerBtn { 
+    display: flex;
+    flex-direction: row;
+    gap: 24px;
+    margin-top: 48px;
+
+
+}
+
+.bannerBtn button {
+    padding: 10px 32px;
+    background: #00ADB5;
+    border: none;
+    border-radius: 24px;
+    font-family: "poppins" , sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #EEEEEE;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.bannerBtn button:hover {
+background-color: #393E46;
+Opacity: 75%;transition: linear all .3s;
+
+}
+
+
+/* About Part Css Start  */
+#aboutPart{
+    background-color: #222831;
+    padding-top: 230pxpx;
+    padding-bottom: 69px;
+}
+
+.aboutLeft h2 {
+    font-family: "poppins", sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 96px;
+    color: #FFFFFF;
+    margin-bottom: 10px;
+
+}
+
+.aboutLeft{
+    margin-top: 26px;
+
+}
+
+.aboutLeft h2 span{
+    color: #00ADB5;
+}
+
+.aboutLeft p {
+    font-family: "poppins",sans-serif;
+    font-weight: 400;
+    font-size:  18px;
+    Color: #EEEEEE;
+    margin-bottom : 10px;
+    width: 389px;
+
+}
+
+.aboutLeft p span {
+    font-weight: 700;
+    font-size:  18px;
+    Color: #EEEEEE;
+    opacity: 100%;
+
+}
+
+.aboutcontent{
+    display: flex;
+    gap: 180px;
+
+}
+/* About Part Css End  */
+
+
+/* myWork Part Start Hare  */
+
+ #myWork{
+    background-color : #222831;
+    background-image: url("../images/baground.jpeg");
+    padding-top: 268px;
+    padding-bottom: 367px;
+    margin-top: 132px;
+ }
+ body {
+    background-color: #222831;
+}
+.myworkcontent h3{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    color: #EEEEEE;
+    line-height: 96px;
+    margin-bottom: 10px;
+}
+
+.myworkcontent h3 span{
+    color: #00ADB5;
+}
+
+.buttonWork {
+
+    display: flex;
+    flex-direction: row;
+    gap: 16px;
+    margin-top: 16px;
+}
+.buttonWork button{
+    padding: 10px 32px;
+     background: #00ADB5 ;
+     border: none;
+     border-radius: 24px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+}
+
+.buttonWork button:hover{
+
+    background-color: rgba(57, 62, 70, 0.5);
+    transition: linear all .3s;
+}
+.box{
+    display: flex;
+     flex-direction: row;
+     gap: 48px;
+     margin-top: 48px;
+}
+.box img {
+    width: 368px;
+    height: 280px;
+    object-fit: cover;
+}
+
+/* myWork Part Ends Hare */
+
+ /* send messsage part start Heare */
+#sendMessage{
+    background-color : #222831;
+    padding: 258px 0;
+    position: relative;
+    border-bottom: 1px solid rgba(238, 238, 238, 0.1);
+}
+.keyboard {
+    position: absolute;
+    top: 60px;
+    left: 1300px;
+}
+
+.mail{
+    position: absolute;
+    bottom: 170px;
+    right: 400px;
+}
+
+.messageLeft{
+    position: relative;
+    width: 600px;
+    
+}
+.messageLeft h4{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 64px;
+    line-height: 80px;
+    color:#EEEEEE;
+    width: 600px;
+}
+.messageLeft h4 span{
+    color: #00ADB5;
+}
+.messageLeft .groupimg {
+   margin-left: 206px;
+}
+ .vitorimg {
+    position: absolute;
+    top:240px;
+    left:40px;
+}
+.messageContent{
+    display: flex;
+    gap: 48px;
+}
+
+.form label{
+    display: block;
+}
+ .contactFlex{
+    display: flex;
+    column-gap: 24px;
+    margin-bottom: 24px;
+  
+ }
+.name input,
+.email input{
+    width: 288px;
+    background-color: #393E46;
+    opacity: 50%;
+    padding: 16px 0 16px 24px;
+    border: none;
+    border-radius: 16px;
+}
+.name input::placeholder{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    opacity: 50%;
+}
+.email input::placeholder{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    opacity: 50%;
+}
+.name label,
+.email label{
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    margin-bottom: 10px;
+}
+
+.messageBox textarea{
+    background-color: #393E46;
+    opacity: 50%;
+    border: none;
+}
+
+.messageBox label{
+     font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+}
+
+.messageBox textarea::placeholder {
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color: #EEEEEE;
+    opacity: 50%;
+}
+.sendMessage button{
+     padding: 10px 32px;
+     background: #00ADB5 ;
+     border: none;
+     border-radius: 24px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 700;
+    font-size: 18px;
+    color:#EEEEEE;
+    text-shadow: 0px 4px 4px rgba(0, 0, 0, 0.5);
+    cursor: pointer;
+    margin-top: 24px;
+}
+.bannerButton button:hover{
+    background-color: rgba(57, 62, 70, 0.75);
+    transition: linear all .3s;
+}
+.sendMessage button i{
+    margin-left: 12px;
+}
+ 
+/* send messsage part End Heare */
+
+
+ /* futter part Start Heare */
+  #fotterPart{
+    background-color : #222831;
+    padding-top: 100px;
+    padding-bottom: 250px;
+    padding-left: 350px;
+  }
+  .fotterContent{
+    position: relative;
+  }
+.boxOne{
+    position: absolute;
+    left: 170px;
+    width: 475px;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+  }
+  .home{
+    padding-top: 10px;
+    width: 108px;
+    height: 47px;
+    text-align: center;
+    margin-left: 48px;
+     font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color:#EEEEEE;
+  }
+
+   .about{
+    padding-top: 10px;
+    width: 143px;
+    height: 47px;
+    text-align: center;
+    margin-left: 48px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color:#EEEEEE;
+  }
+
+  .contact{
+    padding-top: 10px;
+    width: 128px;
+    height: 47px;
+    text-align: center;
+    margin-left: 48px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color:#EEEEEE;
+  }
+  i{
+    padding-right: 10px;
+  }
+  .boxTwo{
+    position: absolute;
+    top: 70px;
+    left: 300px;
+    width: 264px;
+    height: 48px;
+    display: flex;
+    flex-direction: row;
+    
+  }
+
+
+  .boxTwo img{
+    padding-right: 24px;
+  }
+  .boxThree{
+    padding: 48px 96px;
+    position: absolute;
+    top: 250px;
+    right: 0;
+  }
+
+
+ .boxThree h5{
+    margin-top: 38px;
+    margin-bottom: 38px;
+    margin-left: 48px;
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-size: 18px;
+    color:#EEEEEE;
+  }
+
+ /* futter part Ends Heare */
